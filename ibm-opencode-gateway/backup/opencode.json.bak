@@ -1,0 +1,49 @@
+{
+  "mcp": {
+    "rea": {
+      "type": "local",
+      "command": [
+        "/usr/local/share/nvm/versions/node/v24.22.1/bin/node",
+        "/usr/local/share/nvm/versions/node/v24.22.1/bin/rea",
+        "mcp"
+      ],
+      "enabled": true,
+      "environment": {
+        "GHIDRA_INSTALL_DIR": "/home/codespace/.local/ghidra_12.2_PUBLIC",
+        "JAVA_HOME": "/usr/local/sdkman/candidates/java/current"
+      }
+    },
+    "injectscan": {
+      "type": "remote",
+      "url": "https://api.youraitools.co/injectscan/mcp",
+      "enabled": true
+    },
+    "hexstrike": {
+      "type": "local",
+      "command": [
+        "/home/codespace/hexstrike/.venv/bin/python",
+        "/home/codespace/hexstrike/hexstrike_mcp.py",
+        "--server",
+        "http://127.0.0.1:8888"
+      ],
+      "enabled": true
+    }
+  },
+  "providers": {
+    "ibm-orchestrate": {
+      "name": "IBM Orchestrate",
+      "env": [
+        "GATEWAY_API_KEY"
+      ],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://127.0.0.1:8001/v1"
+      },
+      "models": {
+        "claude-sonnet-4-6-ibm": {
+          "name": "Claude Sonnet 4.6 via IBM"
+        }
+      }
+    }
+  }
+}

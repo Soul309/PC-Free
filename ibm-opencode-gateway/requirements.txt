@@ -1,0 +1,14 @@
+fastapi==0.168.3
+fastapi-openai-compat==1.4.0
+ibm-cloud-sdk-core==3.28.3
+ibm-cos-sdk==2.14.3
+ibm-cos-sdk-core==2.14.3
+ibm-cos-sdk-s3transfer==2.14.3
+ibm-watsonx-orchestrate-clients==2.20.0
+ibm-watsonx-orchestrate-core==2.20.0
+ibm-watsonx-orchestrate-sdk==2.20.0
+ibm_watsonx_ai==1.9.2
+langchain-core==1.9.5
+langchain-openai==1.8.11
+langchain-protocol==0.0.22
+uvicorn==0.58.0
